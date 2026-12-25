@@ -1,0 +1,5 @@
+Test ID: T02
+Test case: Missing or empty input
+Expected: Program should detect a missing input file.
+Observed: Correctly detected that the input file does not exist.
+Status: PASS

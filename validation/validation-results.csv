@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Dataset should load with all five required columns.,Successfully loaded 24 records with all required columns.,PASS,evidence\T01_evidence.txt
+T02,Missing or empty input,Program should detect a missing input file.,Correctly detected that the input file does not exist.,PASS,evidence\T02_evidence.txt
+T03,Constraint violation,Program should detect a record with a missing document ID.,Correctly detected a record with a missing document ID.,PASS,evidence\T03_evidence.txt

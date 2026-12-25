@@ -1,0 +1,5 @@
+Test ID: T01
+Test case: Normal input
+Expected: Dataset should load with all five required columns.
+Observed: Successfully loaded 24 records with all required columns.
+Status: PASS
